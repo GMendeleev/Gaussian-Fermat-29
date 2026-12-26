@@ -29,4 +29,4 @@ The [Typst source](Gaussian29Reviewed.typ) is included for the paper.
 
 ## Feedback
 
-Corrections and suggestions for formalizing the number-theoretic criterion are welcome through GitHub Issues. The paper and Lean code were developed with assistance from ChatGPT.
+Corrections and suggestions for formalizing the number-theoretic criterion are welcome through GitHub Issues. The paper and Lean code were developed almost entirely from ChatGPT.
