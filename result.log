@@ -1,0 +1,25 @@
+'GaussianFermat.Arithmetic.prime29' does not depend on any axioms
+'GaussianFermat.Arithmetic.split29' does not depend on any axioms
+'GaussianFermat.Arithmetic.modThree29' does not depend on any axioms
+'GaussianFermat.Arithmetic.base29_of_criterion' does not depend on any axioms
+'GaussianFermat.Arithmetic.bern29' does not depend on any axioms
+'GaussianFermat.Arithmetic.euler29' does not depend on any axioms
+'GaussianFermat.Arithmetic.multiples_of_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+GaussianFermat.Arithmetic.multiples_of_criterion (criterion : GaussianFermat.Arithmetic.GaussianCriterion) (n : Nat)
+  (hn : 0 < n) : GaussianFermat.Holds (29 * n)
+def GaussianFermat.Arithmetic.GaussianCriterion : Prop :=
+∀ (p u : Nat) (b e : List Nat),
+  GaussianFermat.Arithmetic.primeCheck p = true →
+    (u ^ 2 + 1) % p = 0 →
+      p % 3 = 2 →
+        GaussianFermat.Arithmetic.bernCheck p b = true →
+          GaussianFermat.Arithmetic.eulerCheck p e = true → GaussianFermat.Holds p
+'GaussianFermat.Exact.exactBern' does not depend on any axioms
+'GaussianFermat.Exact.exactEuler' does not depend on any axioms
+'GaussianFermat.Exact.character_identity' does not depend on any axioms
+'GaussianFermat.Exact.character_nonzero' does not depend on any axioms
+'GaussianFermat.Exact.ordinary_nonzero' does not depend on any axioms
+'GaussianFermat.Exact.scale_unit' does not depend on any axioms
+'GaussianFermat.Arithmetic.paper29' depends on axioms: [propext, Classical.choice, Quot.sound]
+GaussianFermat.Arithmetic.paper29 (criterion : GaussianFermat.Arithmetic.GaussianCriterion) (n : Nat) (hn : 0 < n)
+  (a b c : GaussianFermat.GInt) (h : a ^ (29 * n) + b ^ (29 * n) = c ^ (29 * n)) : a * b * c = 0
